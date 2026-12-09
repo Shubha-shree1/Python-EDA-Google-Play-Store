@@ -1,0 +1,5 @@
+Dataset,Step,Rows_Before,Rows_After,Rows_Removed,Notes
+Apps,Remove exact duplicate rows,10841,10358,483,Only fully identical rows were removed.
+Apps,Remove malformed category records,10358,10357,1,Rows with numeric Category values were treated as malformed records.
+Reviews,Remove exact duplicate rows,64295,30679,33616,Only fully identical review records were removed.
+Reviews,Remove blank or missing review text,30679,29692,987,Records without review text were excluded from text/sentiment analysis.
